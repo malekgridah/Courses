@@ -149,6 +149,8 @@ The offers on top of the table are time-limited and will expire soon. So, hurry 
 | Cloud | Google Cloud Skills Boost | Cloud Engineering | [Link](https://www.cloudskillsboost.google/course_templates/695) | Unlimited |
 | AI | Elements of AI | Free online courses about the basics of AI | [Link](https://www.elementsofai.com/) | Unlimited |
 | AI | LinkedIn | Career Essentials in Generative AI by Microsoft and LinkedIn | [Link](https://www.linkedin.com/learning/paths/career-essentials-in-generative-ai-by-microsoft-and-linkedin) | Unknown |
+| AI | Simplilearn | Generative AI for Beginners - Free Certification Course | [Link](https://www.simplilearn.com/generative-ai-for-beginners-free-course-skillup) | 90 Days |
+
 
 <p align="center"><a href="#table-of-contents">(back to top)</a></p>
 
